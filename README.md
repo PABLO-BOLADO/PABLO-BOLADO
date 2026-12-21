@@ -1,4 +1,4 @@
-# Pablo Bolado
+# PABLO BOLADO
 
 **Data engineering & BI.** I build local-first tooling that makes reporting data
 defensible — crosswalks, golden records and analytics artefacts you can explain
