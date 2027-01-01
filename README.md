@@ -10,8 +10,6 @@ to a compliance officer, without copying the data anywhere.
 
 ---
 
-[![MESH_SILOS: a map of four databases and how they connect](https://raw.githubusercontent.com/PABLO-BOLADO/MESH_SILOS/main/docs/evidence/map-real-fixture-dark-1440.png)](https://github.com/PABLO-BOLADO/MESH_SILOS)
-
 ## What I'm working on
 
 | Project | What it is | Stack |
