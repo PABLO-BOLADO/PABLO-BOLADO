@@ -1,8 +1,8 @@
 # Pablo Bolado
 
-Business analysis, BI, FP&A and data governance. Ten years in banking, airports, property and investment funds.
+Ten years across banking, finance, data and transformation: reporting and business intelligence (BI), financial planning and analysis (FP&A), data governance, automation and AI.
 
-These projects deal with figures that do not match between departments, data that cannot leave the company, and results that have to be explained to an auditor. Most of them work on the computer where the data already is, without copying it anywhere.
+Finance and data by day, fixing slow reports and figures that do not match, so that people trust the same numbers. Software builder by night, starting with local AI.
 
 🌐 **[hecateforge.com](https://hecateforge.com/)** - the full portfolio: projects, career and contact
 
